@@ -1,8 +1,7 @@
 # Claire & Alex: City Outbreak
 
-A 2D top-down pixel-art C99 zombie survival shooter where Claire and Alex battle through quarantined city streets lined with abandoned cars, city storefronts, and trees, draft upgraded firearms between districts, and confront **Patient Zero**.
+A 2D top-down pixel-art zombie survival shooter where Claire and Alex battle through quarantined city streets lined with abandoned city and confront **Patient Zero**.
 
-Built 100% in C99 using **raylib** with embedded pixel-art sprite atlases and procedural sound synthesis into a standalone Windows executable — just double-click `ClaireAndAlex.exe` (or `main.exe`) to play!
 
 ## Controls
 
